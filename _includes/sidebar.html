@@ -24,15 +24,11 @@
         {% endif %}
       {% endif %}
     {% endfor %}
-
-    <a class="sidebar-nav-item{% if page.url == '{{ site.baseurl }}/gsoc' %} active{% endif %}" href="{{ site.baseurl }}/gsoc">GSOC 2017</a>
-
-    <span class="sidebar-nav-item">Currently v{{ site.version }}</span>
   </nav>
 
   <div class="sidebar-item">
     <p>
-      &copy; {{ site.time | date: '%Y' }}. All rights reserved.
+      &copy; {{ site.time | date: '%Y' }}.
     </p>
   </div>
 </div>

@@ -3,10 +3,10 @@ permalink:           pretty
 # Setup
 title:               'Dr V Gladkova (they/them)'
 tagline:             'mathematician etc.'
-description:         'Not much here yet but will keep updating'
+description:         'Not much here yet :P'
 url:                 'http://valglad.github.io'
 baseurl:             ''
-gems:                [jekyll-paginate,jekyll-feed]
+gems:                [jekyll-paginate, jekyll-feed]
 paginate:            5
 paginate_path:       '/gsoc/:num/'
 
